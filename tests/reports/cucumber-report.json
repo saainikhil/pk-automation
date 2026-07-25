@@ -1,0 +1,752 @@
+[
+  {
+    "description": "  As a user of Peddamma’s Kitchen\n  I want to authenticate securely",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-authentication;successful-login-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Successful login with valid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1158206899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2588763300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "the user logs in with valid credentials",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 496674600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "the user should be redirected to the home page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:56"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18184699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "the home page title should contain \"Home | Peddamma’s Kitchen\"",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 64643199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 548724599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 6
+          },
+          {
+            "name": "@positive",
+            "line": 6
+          },
+          {
+            "name": "@regression",
+            "line": 6
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-authentication;login-fails-with-invalid-password",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "Login fails with invalid password",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1327280200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2497680300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "the user attempts to login with a valid username and invalid password",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 183292000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "the user should remain on the login page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 30305899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "the user should not reach the home page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:72"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4960800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 379806899
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@sanity",
+            "line": 13
+          },
+          {
+            "name": "@negative",
+            "line": 13
+          },
+          {
+            "name": "@regression",
+            "line": 13
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-authentication;login-fails-when-username-and-password-are-blank",
+        "keyword": "Scenario",
+        "line": 21,
+        "name": "Login fails when username and password are blank",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 884447899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 22,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2463840799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 23,
+            "name": "the user attempts to login with blank username and password",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 177222299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 24,
+            "name": "the user should remain on the login page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19517199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 25,
+            "name": "the login form should remain visible",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:76"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19467300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 405091500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@sanity",
+            "line": 20
+          },
+          {
+            "name": "@negative",
+            "line": 20
+          },
+          {
+            "name": "@regression",
+            "line": 20
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-authentication;login-fails-when-username-is-blank-and-password-is-provided",
+        "keyword": "Scenario",
+        "line": 28,
+        "name": "Login fails when username is blank and password is provided",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 639595900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 29,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1589112199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 30,
+            "name": "the user attempts to login with blank username and valid password",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 168156199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 31,
+            "name": "the user should remain on the login page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20262299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 32,
+            "name": "the login form should remain visible",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:76"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 16146499
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 354993200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 27
+          },
+          {
+            "name": "@negative",
+            "line": 27
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-authentication;login-fails-when-password-is-blank-and-username-is-provided",
+        "keyword": "Scenario",
+        "line": 35,
+        "name": "Login fails when password is blank and username is provided",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 620299200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 36,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1711135099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 37,
+            "name": "the user attempts to login with valid username and blank password",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:45"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 164154399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 38,
+            "name": "the user should remain on the login page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17202600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 39,
+            "name": "the login form should remain visible",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:76"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14348500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 293852200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 34
+          },
+          {
+            "name": "@negative",
+            "line": 34
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-authentication;password-field-masks-entered-characters",
+        "keyword": "Scenario",
+        "line": 42,
+        "name": "Password field masks entered characters",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 651167499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 43,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1762715500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 44,
+            "name": "the password field should mask user input",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:88"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10878199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 441222600
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 41
+          },
+          {
+            "name": "@security",
+            "line": 41
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-authentication;login-page-shows-required-fields,-placeholders,-and-login-button",
+        "keyword": "Scenario",
+        "line": 47,
+        "name": "Login page shows required fields, placeholders, and login button",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 637084200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 48,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1628187899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 49,
+            "name": "the login page should show valid login fields and controls",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:81"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 43212400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 50,
+            "name": "the login page should be served over HTTPS",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:92"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 868599
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 335220499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 46
+          },
+          {
+            "name": "@ui",
+            "line": 46
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-authentication;login-page-displays-primary-navigation-links",
+        "keyword": "Scenario",
+        "line": 53,
+        "name": "Login page displays primary navigation links",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 678266999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 54,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 950725699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 55,
+            "name": "the login page should display navigation links",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:96"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 103582000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 642156999
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 52
+          },
+          {
+            "name": "@ui",
+            "line": 52
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-authentication;authenticated-session-persists-after-page-refresh",
+        "keyword": "Scenario",
+        "line": 58,
+        "name": "Authenticated session persists after page refresh",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 782303199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 59,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 954259000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 60,
+            "name": "the user logs in with valid credentials",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 485885300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 61,
+            "name": "the user refreshes the page",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:52"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2793300899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 62,
+            "name": "the user should still be authenticated after page refresh",
+            "match": {
+              "location": "tests\\StepDefinitions\\LoginSteps.js:103"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 35188300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 328259700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 57
+          },
+          {
+            "name": "@session",
+            "line": 57
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-authentication",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login Authentication",
+    "tags": [],
+    "uri": "tests\\Features\\login.feature"
+  }
+]

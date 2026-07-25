@@ -1,0 +1,26 @@
+{
+  "name": "bdd-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "smoke": "cucumber-js --tags @smoke",
+    "sanity": "cucumber-js --tags @sanity",
+    "regression": "cucumber-js --tags @regression",
+    "login": "cucumber-js tests/Features/login.feature",
+    "parallel": "cucumber-js --parallel 4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.0.0",
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.3"
+  },
+  "dependencies": {
+    "winston": "^3.19.0"
+  }
+}

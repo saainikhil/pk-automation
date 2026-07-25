@@ -1,0 +1,18 @@
+[19-07-2026 10:05:30] INFO : Entering Username : test
+[19-07-2026 10:05:30] INFO : Entering Password: test123
+[19-07-2026 10:05:30] INFO : Clicking Sign In Button
+[19-07-2026 10:05:35] INFO : Entering Username : test
+[19-07-2026 10:05:35] INFO : Entering Password: wrong123
+[19-07-2026 10:05:35] INFO : Clicking Sign In Button
+[19-07-2026 10:05:39] INFO : Entering Username : 
+[19-07-2026 10:05:39] INFO : Entering Password: 
+[19-07-2026 10:05:39] INFO : Clicking Sign In Button
+[19-07-2026 10:05:41] INFO : Entering Username : 
+[19-07-2026 10:05:41] INFO : Entering Password: test123
+[19-07-2026 10:05:42] INFO : Clicking Sign In Button
+[19-07-2026 10:05:44] INFO : Entering Username : test
+[19-07-2026 10:05:44] INFO : Entering Password: 
+[19-07-2026 10:05:44] INFO : Clicking Sign In Button
+[19-07-2026 10:05:54] INFO : Entering Username : test
+[19-07-2026 10:05:55] INFO : Entering Password: test123
+[19-07-2026 10:05:55] INFO : Clicking Sign In Button
