@@ -1,0 +1,11 @@
+{
+  "name": "playwright-test-agents",
+  "displayName": "Playwright Test Agents",
+  "version": "1.0.0",
+  "description": "Playwright AI Test Agents (Planner, Generator, Healer), pk-framework skills, and Playwright Test MCP configuration.",
+  "suggestedPrompts": [
+    "Run playwright-test-planner on the Login module and save specs/login.plan.md",
+    "Run playwright-test-generator to automate scenarios from specs/login.plan.md",
+    "Run playwright-test-healer to diagnose and repair failing Playwright tests"
+  ]
+}

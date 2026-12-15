@@ -1,0 +1,9 @@
+[15-12-2026 16:19:30] INFO : Navigating to: https://peddammaskitchen.netlify.app/login
+[15-12-2026 16:19:32] INFO : Entering Username : test
+[15-12-2026 16:19:32] INFO : Entering Password: [REDACTED]
+[15-12-2026 16:19:32] INFO : Clicking Sign In Button
+[15-12-2026 16:19:33] INFO : Navigating to: https://peddammaskitchen.netlify.app/products
+[15-12-2026 16:19:35] INFO : Adding product 1 to cart from catalog card
+[15-12-2026 16:19:35] INFO : Adding product 3 to cart from catalog card
+[15-12-2026 16:19:36] INFO : Opening Cart page via header Cart button
+[15-12-2026 16:19:37] INFO : Clearing all items from cart

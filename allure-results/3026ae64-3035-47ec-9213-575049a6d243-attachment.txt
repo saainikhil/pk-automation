@@ -1,0 +1,6 @@
+[15-12-2026 16:19:48] INFO : Navigating to: https://peddammaskitchen.netlify.app/login
+[15-12-2026 16:20:01] INFO : Entering Username : test
+[15-12-2026 16:20:02] INFO : Entering Password: [REDACTED]
+[15-12-2026 16:20:02] INFO : Clicking Sign In Button
+[15-12-2026 16:20:02] INFO : Setting raw localStorage.pk_cart value for resilience verification
+[15-12-2026 16:20:02] INFO : Navigating to: https://peddammaskitchen.netlify.app/cart

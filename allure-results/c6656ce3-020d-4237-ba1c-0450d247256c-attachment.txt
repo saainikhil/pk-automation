@@ -1,0 +1,2 @@
+[15-12-2026 16:34:19] INFO : Navigating to: https://peddammaskitchen.netlify.app/cart
+[15-12-2026 16:34:20] INFO : Opening Cart page via footer Quick Links

@@ -1,0 +1,6 @@
+[15-12-2026 16:34:13] INFO : Navigating to: https://peddammaskitchen.netlify.app/login
+[15-12-2026 16:34:14] INFO : Entering Username : test
+[15-12-2026 16:34:14] INFO : Entering Password: [REDACTED]
+[15-12-2026 16:34:15] INFO : Clicking Sign In Button
+[15-12-2026 16:34:15] INFO : Navigating to: https://peddammaskitchen.netlify.app/products
+[15-12-2026 16:34:17] INFO : Opening product detail page for product 7
