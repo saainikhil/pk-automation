@@ -18,5 +18,28 @@
   "EMPTY_CREDENTIALS": {
     "username": "",
     "password": ""
-  }
+  },
+  "UNKNOWN_USER": {
+    "username": "unknown_user_99",
+    "password": "wrongPassword123"
+  },
+  "SHORT_USERNAME": {
+    "username": "ab"
+  },
+  "WHITESPACE_USERNAME": {
+    "username": "   "
+  },
+  "SHORT_PASSWORD": {
+    "password": "123"
+  },
+  "SPECIAL_CHAR_USER": {
+    "username": "<script>alert(1)</script>",
+    "password": "wrongPassword123"
+  },
+  "ACCEPTED_USERNAMES": [
+    "test",
+    "test@pk",
+    "demo",
+    "admin"
+  ]
 }

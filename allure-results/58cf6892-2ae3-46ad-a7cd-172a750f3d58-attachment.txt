@@ -1,0 +1,4 @@
+[15-12-2026 14:48:16] INFO : Navigating to: https://peddammaskitchen.netlify.app/login
+[15-12-2026 14:48:24] INFO : Entering Username : test
+[15-12-2026 14:48:25] INFO : Entering Password: [REDACTED]
+[15-12-2026 14:48:25] INFO : Clicking Sign In Button

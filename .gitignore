@@ -3,3 +3,6 @@ playwright-report/
 test-results/
 .env
 tests/reports/
+tests/.auth/
+allure-report/
+.playwright-mcp/

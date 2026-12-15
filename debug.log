@@ -1,0 +1,20 @@
+[1215/161714.490:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161714.600:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161714.676:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161714.778:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161722.346:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161722.493:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161722.687:ERROR:gpu\ipc\client\command_buffer_proxy_impl.cc:285] ContextResult::kTransientFailure: Failed to send GpuControl.CreateCommandBuffer.
+[1215/161722.821:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161722.844:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161729.207:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161729.252:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161729.288:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161729.465:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161735.142:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161735.548:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161735.611:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161735.820:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161744.954:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/161745.028:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
+[1215/164033.356:WARNING:net\dns\dns_config_service_win.cc:609] Failed to read DnsConfig.
