@@ -1,0 +1,31 @@
+{
+  "name": "bdd-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js --import tests/stepDefinitions/**/*.js --import tests/hooks/**/*.js",
+    "allure:generate": "allure generate allure-results --clean",
+    "allure:open": "allure open allure-report",
+    "allure:serve": "allure serve allure-results",
+    "smoke": "cucumber-js --tags @smoke --import tests/stepDefinitions/**/*.js --import tests/hooks/**/*.js",
+    "sanity": "cucumber-js --tags @sanity --import tests/stepDefinitions/**/*.js --import tests/hooks/**/*.js",
+    "regression": "cucumber-js --tags @regression --import tests/stepDefinitions/**/*.js --import tests/hooks/**/*.js",
+    "login": "cucumber-js tests/Features/login.feature --import tests/stepDefinitions/**/*.js --import tests/hooks/**/*.js",
+    "parallel": "cucumber-js --parallel 4 --import tests/stepDefinitions/**/*.js --import tests/hooks/**/*.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.0.0",
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.3",
+    "allure-commandline": "^2.43.0",
+    "allure-cucumberjs": "^3.10.2"
+  },
+  "dependencies": {
+    "winston": "^3.19.0"
+  }
+}
