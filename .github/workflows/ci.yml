@@ -1,0 +1,20 @@
+name: PK Automation CI
+
+on:
+  push:
+    branches:
+      - feature/ci-cd-integration
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print welcome message
+        run: echo "Hello Nikhil, welcome to CI/CD"
+
+      - name: Check Node version
+        run: node -v
+
+      - name: Check NPM version
+        run: npm -v
