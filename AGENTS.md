@@ -82,3 +82,11 @@ When healing failing Playwright tests:
 
 - Official upstream Playwright definitions for VS Code / Copilot reside in `.github/agents/*.agent.md`, `.github/prompts/*.prompt.md`, and `.vscode/mcp.json` (generated via `npx playwright init-agents --loop=vscode --prompts`). Do not hand-edit those files with project-specific rules so future `npx playwright init-agents` upgrades remain clean.
 - Antigravity-native agents, skills, and MCP configuration live separately in `.agents/plugins/playwright-test-agents/` alongside this root `AGENTS.md`.
+
+## AI Agent Protection Rules
+
+- Do not delete or rename files inside .agents/.
+- Do not modify Playwright agent configurations without approval.
+- Preserve Planner, Generator and Healer skills.
+- Preserve MCP and plugin configurations.
+- Ask for approval before removing framework components.
